@@ -135,15 +135,15 @@ src="https://www.facebook.com/tr?id=1668507978060801&ev=PageView&noscript=1"
 </div>
 <div class="wrap">
   <header>
-    <div class="brand">BAZIIGAR  PRIVATE</div>
+    <div class="brand"></div>
     <a class="badge" href="https://t.me/+IpaVoaunoIUzYmRl" target="_blank" rel="noopener noreferrer">ADS BY SAHIL</a>
   </header>
   <main>
     <section class="hero">
-      <h1>BAZIIGAR  PRIVATE</h1>
+      <h1>BAZIIGAR BHAI</h1>
       <div class="rule"></div>
       <p class="sub">Market insights, numbers &amp; trading-focused updates — all in one place.</p>
-      <a class="cta" href="https://t.me/+IpaVoaunoIUzYmRl" target="_blank" rel="noopener noreferrer">JOIN TELEGRAM</a>
+      <a class="cta" href="https://t.me/+IpaVoaunoIUzYmRl" target="_blank" rel="noopener noreferrer">JOIN KARO BHAI</a>
     </section>
 
     <!-- REAL REVIEWS ONLY: paste genuine, permitted member feedback here, then remove this comment.
